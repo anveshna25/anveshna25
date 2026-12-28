@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Anveshna&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 7, Total Commits  : 2130, Total PRs: 469, Total PRs Merged: 388, Total PRs Reviewed: 782, Total Issues: 380, Contributed to (last year): 27</desc>
+        <desc id="descId">Total Stars Earned: 8, Total Commits  : 2131, Total PRs: 469, Total PRs Merged: 388, Total PRs Reviewed: 782, Total Issues: 380, Contributed to (last year): 27</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 90.13334292922863;
+        stroke-dashoffset: 88.6344816173932;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >7</text>
+      >8</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
